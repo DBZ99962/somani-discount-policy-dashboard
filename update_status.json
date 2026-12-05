@@ -3,7 +3,7 @@
   "previous_source": "OT DT - 04.12.2026.xlsx",
   "comparison_from": "OT DT - 04.12.2026.xlsx",
   "comparison_to": "OT DT - 04.12.2026.xlsx",
-  "updated": "2026-12-05T10:30:43",
+  "updated": "2026-12-05T17:05:24",
   "today": "2026-12-05",
   "invoice_count": 6883,
   "party_count": 1669,
@@ -16,5 +16,5 @@
   "ignored_small_count": 149,
   "ignored_small_amount": 158.12,
   "salesman_source": "DSR MAPPING OCT26.xlsx",
-  "unassigned_salesman_parties": 426
+  "unassigned_salesman_parties": 424
 }
